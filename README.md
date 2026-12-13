@@ -18,10 +18,10 @@ $$(x - x_0)^2 + (y - y_0)^2 = \frac{1}{2}(z - z_0)^2$$
 
 ## Instrucciones de ejecución
 1. Clonar el repositorio e ingresar al directorio:
-
-   ```bash
-   git clone https://github.com/Codelivois/IEE2714-Tarea5.git
-   cd IEE2714-Tarea5```
+```bash
+git clone https://github.com/Codelivois/IEE2714-Tarea5.git
+cd IEE2714-Tarea5
+```
 
 2. Instalar las dependencias:
 ```bash
